@@ -1,0 +1,44 @@
+﻿using ErpSystemBeniSouef.Core.DTOs.StorekeeperResponseDto;
+using ErpSystemBeniSouef.Core.DTOs.SupplierDto;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ErpSystemBeniSouef.Core.Contract
+{
+    public interface ISupplier
+    {
+        #region sync Region
+       // IReadOnlyList<SupplierDto> GetAll();
+
+         Task<IReadOnlyList<SupplierDto>> GetAllAsync();
+
+        //  SupplierDto GetById(int id);
+        /*
+        IReadOnlyList<SupplierDto> GetSubAreaDtoByMainAreaId(int SupplierId);
+        */
+        SupplierDto Create(CreateSupplierDto createDto);
+
+        bool Update(UpdateSupplierDto updateDto);
+
+        bool SoftDelete(int id);
+        #endregion
+
+
+        #region Async Region
+     //   Task<SupplierDto> GetByIdAsync(int id);
+
+       // Task<IReadOnlyList<SupplierDto>> GetAllAsync();
+
+       // Task<IReadOnlyList<SupplierDto>> GetSubAreaDtoByMainAreaIdAsync(int StorekeeperId);
+
+        //Task<SupplierDto> CreateAsync(CreateSupplierDto createDto);
+
+       // Task<SupplierDto> UpdateAsync(UpdateSupplierDto updateDto);
+
+       // Task<bool> SoftDeleteAsync(int id);
+        #endregion
+    }
+}

@@ -1,0 +1,47 @@
+﻿[
+  {
+    "Name": "أحمد عبد الرحمن",
+    "Username": "ahmed.abdelrahman",
+    "Password": "123456",
+    "CreatedDate": "2025-09-14T07:20:29.992918",
+    "UpdatedDate": "2025-09-14T07:20:29.992922",
+    "DeletionDate": "2025-09-14T07:20:29.992923",
+    "IsDeleted": false
+  },
+  {
+    "Name": "محمود السيد",
+    "Username": "mahmoud.elsayed",
+    "Password": "123456",
+    "CreatedDate": "2025-09-14T07:20:29.992929",
+    "UpdatedDate": "2025-09-14T07:20:29.992930",
+    "DeletionDate": "2025-09-14T07:20:29.992931",
+    "IsDeleted": false
+  },
+  {
+    "Name": "محمد حسن",
+    "Username": "mohamed.hassan",
+    "Password": "123456",
+    "CreatedDate": "2025-09-14T07:20:29.992939",
+    "UpdatedDate": "2025-09-14T07:20:29.992940",
+    "DeletionDate": "2025-09-14T07:20:29.992941",
+    "IsDeleted": false
+  },
+  {
+    "Name": "خالد إبراهيم",
+    "Username": "khaled.ibrahim",
+    "Password": "123456",
+    "CreatedDate": "2025-09-14T07:20:29.992945",
+    "UpdatedDate": "2025-09-14T07:20:29.992946",
+    "DeletionDate": "2025-09-14T07:20:29.992947",
+    "IsDeleted": false
+  },
+  {
+    "Name": "طارق علي",
+    "Username": "tarek.ali",
+    "Password": "123456",
+    "CreatedDate": "2025-09-14T07:20:29.992950",
+    "UpdatedDate": "2025-09-14T07:20:29.992951",
+    "DeletionDate": "2025-09-14T07:20:29.992952",
+    "IsDeleted": false
+  }
+]
